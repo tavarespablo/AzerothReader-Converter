@@ -1,0 +1,15 @@
+Azeroth Reader
+All rights reserved.
+
+You may download, install, inspect and use this software free of charge for
+personal use. You may keep local backup copies. This notice does not grant
+permission to sell, repackage or redistribute the original software, artwork
+or demonstration story. Rights provided by applicable law are unaffected.
+
+Third-party material remains subject to its own terms. The Liberation fonts
+in the addon are provided under the SIL Open Font License 1.1. See
+Fonts/LICENSE_LIBERATION.txt in the addon folder for credits and license.
+
+World of Warcraft and related marks belong to their respective owners.
+This independent project is not affiliated with or endorsed by Blizzard
+Entertainment. No rights to books imported by users are granted here.
