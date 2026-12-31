@@ -2,61 +2,71 @@
 
 **[Download the latest converter for Windows](https://github.com/tavarespablo/AzerothReader-Converter/releases/latest)** · [Português](#português) · [Español](#español)
 
-Choose the **Conversor.zip** asset under **Assets**. GitHub’s automatic source archives contain only this guide and the license. The Azeroth Reader addon is installed separately.
+Choose **AzerothReader-1.6.0-Conversor.zip** under Assets. Extract it before opening **Azeroth Reader Converter.exe**. The source archives contain documentation only.
 
-## Getting started
+Windows x64 · Portable · No Python installation needed · [License](LICENSE.txt)
 
-Free, offline companion for importing your own DRM-free text EPUBs. Requires
-Python 3.12+ with Tkinter. Extract outside the game. Keep WoW closed while
-changing the library. Your original EPUB is kept intact.
+![Converter showing the included story and an example folder](converter.png)
 
-**Upgrading from 1.4 or earlier** — Back up the existing addon and its saved
-variables. Before replacing the old addon, open a terminal in this converter
-folder and run `python -B -X utf8 importar.py --migrate`. Check the reported book
-count. If the command fails, keep the old installation. Add
-`--addon "D:\World of Warcraft\_forever_\Interface\AddOns\AzerothReader"`
-for a custom location. Install 1.5 after migration, before importing more books.
+## English
 
-1. For a new installation, install the Azeroth Reader addon first.
-2. Run **Importar livros.cmd**, choose **Addon folder** if needed, then **Import EPUB**.
-3. Keep the two sibling folders AzerothReader and AzerothReader_Library enabled
-   in WoW. Type /azerothreader and open Library. Only update AzerothReader.
-4. Use **Back up** for a private copy of active books and available account
-   data. Only restore trusted backups created on this installation and profile.
+1. Install Azeroth Reader and close WoW Forever. Extract this ZIP outside the
+   game folder and open Azeroth Reader Converter.exe. No Python setup needed.
+2. Confirm the folder. Drag one or more DRM-free EPUBs into the window or
+   click Import EPUB. Wait for the result for each book.
+3. Start WoW. Enable Azeroth Reader and Azeroth Reader - Library at character
+   selection. Type /azerothreader and open Library.
 
-The converter writes local Lua data and textures. It does not contact a server.
-Import only books you have permission to use. Never distribute your library,
-backups or account files. Do not install converted Lua files from strangers.
+Ctrl+O selects files. F1 shows the steps. Use Back up and Restore on the
+main screen. Keep your backups private. Only restore trusted backups you
+made on this PC with this Windows profile.
+
+Updating from 1.4 or earlier? Before replacing the old addon, back up its
+folder and saved variables. Select the old addon in the converter and
+confirm the copy. Verify the count before updating. If it fails, keep the
+old installation. From 1.5 onward, always keep AzerothReader_Library.
 
 ## Português
 
-[Baixar o conversor para Windows](https://github.com/tavarespablo/AzerothReader-Converter/releases/latest) · Em **Assets**, escolha o ZIP com **Conversor** no nome.
+1. Instale o Azeroth Reader e feche o WoW Forever. Extraia o ZIP fora da
+   pasta do jogo e abra Azeroth Reader Converter.exe. O Python já vem incluído.
+2. Confirme a pasta. Arraste um ou mais EPUBs sem DRM para a janela ou
+   clique em Importar EPUB. Aguarde o resultado de cada livro.
+3. Abra o WoW. Na seleção de personagens, ative Azeroth Reader e
+   Azeroth Reader - Biblioteca. Digite /ler e abra Biblioteca.
 
-Extraia fora do jogo. Feche o WoW. Use Python 3.12+ com Tkinter no Windows.
-Da 1.4 ou anterior, faça backup e execute **python -B -X utf8 importar.py --migrar**
-antes de substituir o addon. Confira o total. Em caso de erro, preserve a instalação.
-Instale a 1.5 e abra **Importar livros.cmd**. Selecione **Pasta do addon** para
-apontar para AzerothReader. Em **Importar EPUB**, use livros textuais sem DRM.
-Habilite os dois addons e use /ler. Preserve AzerothReader_Library ao atualizar.
+Ctrl+O abre os arquivos e F1 mostra os passos. Criar backup e Restaurar ficam
+na tela principal. Mantenha os backups privados. Restaure apenas cópias
+confiáveis criadas neste computador com seu perfil do Windows.
+
+Usa a versão 1.4 ou anterior? Antes de substituir o addon, faça backup da
+pasta antiga e dos dados salvos. Selecione a pasta antiga no conversor e
+confirme a cópia. Confira a contagem antes de atualizar. Em caso de erro,
+preserve a instalação antiga. Desde a 1.5, mantenha AzerothReader_Library.
 
 ## Español
 
-[Descargar el conversor para Windows](https://github.com/tavarespablo/AzerothReader-Converter/releases/latest) · En **Assets**, elige el ZIP con **Conversor** en el nombre.
+1. Instala Azeroth Reader y cierra WoW Forever. Extrae el ZIP fuera de la
+   carpeta del juego y abre Azeroth Reader Converter.exe. Python ya viene incluido.
+2. Confirma la carpeta. Arrastra uno o varios EPUB sin DRM a la ventana
+   o pulsa Importar EPUB. Espera el resultado de cada libro.
+3. Abre WoW. En la selección de personajes, activa Azeroth Reader y
+   Azeroth Reader - Biblioteca. Escribe /leer y abre Biblioteca.
 
-Extrae la carpeta fuera del juego. Cierra WoW. Usa Python 3.12+ con Tkinter en Windows.
-Desde la versión 1.4 o anterior, crea una copia y ejecuta
-**python -B -X utf8 importar.py --migrate** antes de sustituir el addon.
-Comprueba el total. Si falla, conserva la instalación. Instala la versión 1.5.
-Abre **Importar livros.cmd**. Selecciona AzerothReader en **Carpeta del addon**
-e importa tus EPUB de texto sin DRM. Activa ambos addons y escribe /leer.
-Conserva AzerothReader_Library al actualizar.
+Ctrl+O permite elegir archivos y F1 muestra los pasos. Crear copia y Restaurar
+están en la pantalla principal. Mantén las copias privadas. Restaura únicamente
+copias de confianza creadas en este equipo con tu perfil de Windows.
 
-## Language / Idioma
+¿Usas la versión 1.4 o anterior? Antes de sustituir el addon, crea una copia
+de seguridad de la carpeta antigua y de los datos guardados. Selecciona la
+carpeta antigua en el conversor y confirma la copia. Comprueba el total antes
+de actualizar. Si falla, conserva la instalación anterior. A partir de la
+versión 1.5, conserva AzerothReader_Library.
 
-Windows automatically selects the interface language. To override it, run
-**python -B -X utf8 importar.py --manage --language enUS**.
-Available values include enUS, ptBR, esES and esMX.
+## Download verification
 
-## License
+The Windows executable is unsigned. The release notes list the SHA-256 of the ZIP. To compare it, open PowerShell in your download folder and run
 
-[All Rights Reserved](LICENSE.txt). Free for personal use.
+    Get-FileHash .\AzerothReader-1.6.0-Conversor.zip -Algorithm SHA256
+
+If the values differ, discard the download. The checksum verifies file integrity. It does not certify the publisher.
